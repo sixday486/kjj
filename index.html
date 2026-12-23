@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>孔俊杰 — 信息安全技术</title>
+  <meta name="description" content="孔俊杰的个人主页：信息安全技术专业，专注网络安全与防护。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="logo" aria-label="返回首页">
+        <span class="logo__mark">孔</span>
+        <span class="logo__text">孔俊杰</span>
+      </a>
+      <nav class="nav__links" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#work">方向</a>
+        <a href="#skills">技能</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__content">
+        <p class="hero__eyebrow">信息安全技术专业</p>
+        <h1 class="hero__title">
+          你好，我是 <span class="hero__name">孔俊杰</span>。<br>
+          专注<span class="hero__accent">网络安全</span>，<br>
+          守护数字世界的每一道防线。
+        </h1>
+        <p class="hero__desc">
+          信息安全技术专业学生，对网络攻防、安全运维与数据保护充满热情。
+          善于从攻击者视角思考防御，持续学习前沿安全技术。
+        </p>
+        <div class="hero__actions">
+          <a href="#work" class="btn btn--primary">了解方向</a>
+          <a href="#contact" class="btn btn--ghost">联系我</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__num" data-count="3">0</span>
+            <span class="stat__label">年学习</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="10">0</span>
+            <span class="stat__label">个实践项目</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="5">0</span>
+            <span class="stat__label">项认证</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <div class="orb orb--1"></div>
+        <div class="orb orb--2"></div>
+        <div class="card-float card-float--1">
+          <span class="card-float__dot"></span>
+          <span>网络安全</span>
+        </div>
+        <div class="card-float card-float--2">
+          <span class="card-float__dot card-float__dot--orange"></span>
+          <span>渗透测试</span>
+        </div>
+        <div class="card-float card-float--3">
+          <span class="card-float__dot card-float__dot--navy"></span>
+          <span>安全运维</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section__head">
+        <span class="section__tag">01 — 关于我</span>
+        <h2 class="section__title">以攻促防，以技护安</h2>
+      </div>
+      <div class="about">
+        <div class="about__text">
+          <p>
+            我是孔俊杰，信息安全技术专业学生。对网络安全充满兴趣，
+            喜欢研究漏洞原理、安全架构与防护策略，习惯从实战中理解安全本质。
+          </p>
+          <p>
+            我相信优秀的安全能力源于对细节的执着：一次严谨的日志分析、
+            一个规范的加固方案、一份清晰的风险报告，都能让系统更可靠。
+          </p>
+          <div class="about__tags">
+            <span>网络攻防</span>
+            <span>渗透测试</span>
+            <span>安全运维</span>
+            <span>漏洞分析</span>
+            <span>数据保护</span>
+            <span>安全合规</span>
+          </div>
+        </div>
+        <div class="about__panel">
+          <div class="about__panel-row">
+            <span class="about__panel-label">姓名</span>
+            <span class="about__panel-value">孔俊杰</span>
+          </div>
+          <div class="about__panel-row">
+            <span class="about__panel-label">专业</span>
+            <span class="about__panel-value">信息安全技术</span>
+          </div>
+          <div class="about__panel-row">
+            <span class="about__panel-label">当前状态</span>
+            <span class="about__panel-value about__panel-value--accent">开放实习</span>
+          </div>
+          <div class="about__panel-row">
+            <span class="about__panel-label">擅长领域</span>
+            <span class="about__panel-value">网络安全 / 渗透测试</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="section__head">
+        <span class="section__tag">02 — 研究方向</span>
+        <h2 class="section__title">关注的安全领域</h2>
+      </div>
+      <div class="work-grid">
+        <article class="work-card work-card--featured">
+          <div class="work-card__top">
+            <span class="work-card__index">01</span>
+            <span class="work-card__year">核心</span>
+          </div>
+          <h3 class="work-card__title">网络攻防与渗透测试</h3>
+          <p class="work-card__desc">
+            学习常见漏洞原理与利用方式，通过靶场实践掌握信息收集、漏洞扫描、
+            权限提升与报告撰写，从攻击者视角理解防御重点。
+          </p>
+          <div class="work-card__tags">
+            <span>Kali Linux</span>
+            <span>Burp Suite</span>
+            <span>CTF</span>
+          </div>
+          <a href="#" class="work-card__link">了解更多 <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card__top">
+            <span class="work-card__index">02</span>
+            <span class="work-card__year">实践</span>
+          </div>
+          <h3 class="work-card__title">安全运维与加固</h3>
+          <p class="work-card__desc">
+            关注服务器与网络设备的安全配置、日志审计与应急响应，
+            掌握系统加固与基线核查的基本流程。
+          </p>
+          <div class="work-card__tags">
+            <span>Linux</span>
+            <span>日志审计</span>
+          </div>
+          <a href="#" class="work-card__link">了解更多 <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card__top">
+            <span class="work-card__index">03</span>
+            <span class="work-card__year">拓展</span>
+          </div>
+          <h3 class="work-card__title">数据保护与安全合规</h3>
+          <p class="work-card__desc">
+            学习数据加密、访问控制与隐私保护基础知识，
+            了解等级保护与常见安全合规要求。
+          </p>
+          <div class="work-card__tags">
+            <span>加密技术</span>
+            <span>合规</span>
+          </div>
+          <a href="#" class="work-card__link">了解更多 <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section__head">
+        <span class="section__tag">03 — 技能</span>
+        <h2 class="section__title">能力图谱</h2>
+      </div>
+      <div class="skills">
+        <div class="skill">
+          <div class="skill__head">
+            <span>网络攻防</span>
+            <span class="skill__pct">85%</span>
+          </div>
+          <div class="skill__bar"><div class="skill__fill" data-width="85"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill__head">
+            <span>渗透测试</span>
+            <span class="skill__pct">80%</span>
+          </div>
+          <div class="skill__bar"><div class="skill__fill" data-width="80"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill__head">
+            <span>Linux 与脚本</span>
+            <span class="skill__pct">78%</span>
+          </div>
+          <div class="skill__bar"><div class="skill__fill" data-width="78"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill__head">
+            <span>安全运维</span>
+            <span class="skill__pct">75%</span>
+          </div>
+          <div class="skill__bar"><div class="skill__fill" data-width="75"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contact">
+      <div class="contact">
+        <span class="section__tag">04 — 联系</span>
+        <h2 class="contact__title">期待与你交流安全技术</h2>
+        <p class="contact__desc">
+          如果你有安全相关的想法、实习机会或合作意向，欢迎随时给我发邮件。
+        </p>
+        <a href="mailto:kongjunjie@example.com" class="contact__email">kongjunjie@example.com</a>
+        <div class="contact__socials">
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="博客">博客</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <span>© 2025 孔俊杰. 保留所有权利。</span>
+      <span>用 ♥ 与代码打造</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
